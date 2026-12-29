@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GramSathi - Submit Complaint</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f7f2;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+h1 {
+    color: #187344;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    background: #187344;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #105b34;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #187344;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Submit Your Complaint</h1>
+    <p>GramSathi - Your Village, Your Voice</p>
+
+    <form action="complaint" method="post">
+
+        <label>Complaint Title</label>
+        <input type="text" name="title"
+               placeholder="Enter complaint title" required>
+
+        <label>Complaint Category</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option value="Water Problem">Water Problem</option>
+            <option value="Road Problem">Road Problem</option>
+            <option value="Electricity">Electricity</option>
+            <option value="Sanitation">Sanitation</option>
+            <option value="Street Lights">Street Lights</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Village Name</label>
+        <input type="text" name="village"
+               placeholder="Enter your village name" required>
+
+        <label>Complaint Description</label>
+        <textarea name="description"
+                  placeholder="Explain your problem..."
+                  required></textarea>
+
+        <button type="submit">Submit Complaint</button>
+
+    </form>
+
+    <a href="dashboard.html" class="back">
+        Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>
